@@ -40,10 +40,10 @@ This repository contains a collection of coding problems solved on various platf
 | deep-ml-medium | 5 | 69 | 13 | 5 | 0 | 1 | 7 | 0 | 0 | 0 | 8 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hackerrank-easy | 2 | 17 | 8 | 2 | 0 | 4 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hackerrank-medium | 3 | 57 | 19 | 4 | 1 | 3 | 7 | 0 | 0 | 0 | 6 | 0 | 0 | 2 | 0 | 0 | 1 | 0 |
-| leetcode-easy | 141 | 2300 | 16 | 193 | 6 | 186 | 177 | 54 | 6 | 17 | 231 | 4 | 7 | 16 | 1 | 0 | 16 | 0 |
+| leetcode-easy | 142 | 2309 | 16 | 194 | 6 | 187 | 178 | 54 | 6 | 17 | 233 | 4 | 7 | 16 | 1 | 0 | 16 | 0 |
 | leetcode-medium | 218 | 5510 | 25 | 381 | 9 | 559 | 419 | 124 | 22 | 58 | 466 | 7 | 44 | 68 | 12 | 31 | 33 | 7 |
 | leetcode-hard | 37 | 1164 | 31 | 67 | 5 | 109 | 99 | 24 | 11 | 17 | 84 | 3 | 7 | 15 | 8 | 5 | 9 | 9 |
-| **total** | 441 | 10472 | 23 | 754 | 22 | 997 | 871 | 208 | 40 | 105 | 898 | 27 | 69 | 117 | 23 | 41 | 62 | 16 |
+| **total** | 442 | 10481 | 23 | 755 | 22 | 998 | 872 | 208 | 40 | 105 | 900 | 27 | 69 | 117 | 23 | 41 | 62 | 16 |
 
 ---
 
@@ -51,6 +51,7 @@ This repository contains a collection of coding problems solved on various platf
 
 | Date | Type | Challenge | Problem | Solution |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 | LeetCode Easy | First Matching Character From Both Ends | [leetcode.com](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [python](leetcode/easy/3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) |
 | 2026-11-18 | LeetCode Medium | Minimum Number of Changes to Make Binary String Beautiful | [leetcode.com](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | [python](leetcode/medium/2914.%20Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful.py) |
 | 2026-11-16 | LeetCode Easy | Calculate Digit Sum of a String | [leetcode.com](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [python](leetcode/easy/2243.%20Calculate%20Digit%20Sum%20of%20a%20String.py) |
 | 2026-11-15 | LeetCode Medium | Number of Sub-arrays With Odd Sum | [leetcode.com](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | [python](leetcode/medium/1524.%20Number%20of%20Sub-arrays%20With%20Odd%20Sum.py) |
@@ -60,7 +61,6 @@ This repository contains a collection of coding problems solved on various platf
 | 2026-11-07 | LeetCode Medium | Minimum Moves to Equal Array Elements II | [leetcode.com](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [python](leetcode/medium/462.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20II.py) |
 | 2026-11-07 | LeetCode Medium | Count Islands With Total Value Divisible by K | [leetcode.com](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k) | [python](leetcode/medium/3619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K.py) |
 | 2026-11-07 | LeetCode Easy | Create Grid With Exactly One Path | [leetcode.com](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | [python](leetcode/easy/3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) |
-| 2026-11-07 | LeetCode Medium | Process Tasks Using Servers | [leetcode.com](https://leetcode.com/problems/process-tasks-using-servers/) | [python](leetcode/medium/1882.%20Process%20Tasks%20Using%20Servers.py) |
 # Advent of Code
 ### 2025
 | Day | Challenge | Time | Space | Problem | Solution |
@@ -281,6 +281,7 @@ This repository contains a collection of coding problems solved on various platf
 | 3866 | First Unique Even Element | O(n) | O(n) | [leetcode.com](https://leetcode.com/problems/first-unique-even-element/) | [python](leetcode/easy/3866.%20First%20Unique%20Even%20Element.py) |
 | 3870 | Count Commas in Range | O(1) | O(1) | [leetcode.com](https://leetcode.com/problems/count-commas-in-range/) | [python](leetcode/easy/3870.%20Count%20Commas%20in%20Range.py) |
 | 3875 | Construct Uniform Parity Array I | O(n) | O(1) | [leetcode.com](https://leetcode.com/problems/construct-uniform-parity-array-i/) | [python](leetcode/easy/3875.%20Construct%20Uniform%20Parity%20Array%20I.py) |
+| 3884 | First Matching Character From Both Ends | O(n) | O(1) | [leetcode.com](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [python](leetcode/easy/3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) |
 | 3903 | Smallest Stable Index I | O(n) | O(n) | [leetcode.com](https://leetcode.com/problems/smallest-stable-index-i/) | [python](leetcode/easy/3903.%20Smallest%20Stable%20Index%20I.py) |
 | 3963 | Create Grid With Exactly One Path | O(n * m) | O(n * m) | [leetcode.com](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | [python](leetcode/easy/3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) |
 
