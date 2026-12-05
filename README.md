@@ -41,9 +41,9 @@ This repository contains a collection of coding problems solved on various platf
 | hackerrank-easy | 2 | 17 | 8 | 2 | 0 | 4 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hackerrank-medium | 3 | 57 | 19 | 4 | 1 | 3 | 7 | 0 | 0 | 0 | 6 | 0 | 0 | 2 | 0 | 0 | 1 | 0 |
 | leetcode-easy | 142 | 2309 | 16 | 194 | 6 | 187 | 178 | 54 | 6 | 17 | 233 | 4 | 7 | 16 | 1 | 0 | 16 | 0 |
-| leetcode-medium | 218 | 5510 | 25 | 381 | 9 | 559 | 419 | 124 | 22 | 58 | 466 | 7 | 44 | 68 | 12 | 31 | 33 | 7 |
+| leetcode-medium | 219 | 5526 | 25 | 382 | 9 | 561 | 420 | 124 | 22 | 58 | 467 | 7 | 44 | 68 | 12 | 31 | 33 | 7 |
 | leetcode-hard | 37 | 1164 | 31 | 67 | 5 | 109 | 99 | 24 | 11 | 17 | 84 | 3 | 7 | 15 | 8 | 5 | 9 | 9 |
-| **total** | 442 | 10481 | 23 | 755 | 22 | 998 | 872 | 208 | 40 | 105 | 900 | 27 | 69 | 117 | 23 | 41 | 62 | 16 |
+| **total** | 443 | 10497 | 23 | 756 | 22 | 1000 | 873 | 208 | 40 | 105 | 901 | 27 | 69 | 117 | 23 | 41 | 62 | 16 |
 
 ---
 
@@ -51,6 +51,7 @@ This repository contains a collection of coding problems solved on various platf
 
 | Date | Type | Challenge | Problem | Solution |
 | --- | --- | --- | --- | --- |
+| 2026-12-05 | LeetCode Medium | Resulting String After Adjacent Removals | [leetcode.com](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [python](leetcode/medium/3561.%20Resulting%20String%20After%20Adjacent%20Removals.py) |
 | 2026-12-04 | LeetCode Easy | First Matching Character From Both Ends | [leetcode.com](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [python](leetcode/easy/3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) |
 | 2026-11-18 | LeetCode Medium | Minimum Number of Changes to Make Binary String Beautiful | [leetcode.com](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | [python](leetcode/medium/2914.%20Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful.py) |
 | 2026-11-16 | LeetCode Easy | Calculate Digit Sum of a String | [leetcode.com](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [python](leetcode/easy/2243.%20Calculate%20Digit%20Sum%20of%20a%20String.py) |
@@ -60,7 +61,6 @@ This repository contains a collection of coding problems solved on various platf
 | 2026-11-08 | LeetCode Medium | Count Servers that Communicate | [leetcode.com](https://leetcode.com/problems/count-servers-that-communicate/) | [python](leetcode/medium/1267.%20Count%20Servers%20that%20Communicate.py) |
 | 2026-11-07 | LeetCode Medium | Minimum Moves to Equal Array Elements II | [leetcode.com](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [python](leetcode/medium/462.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20II.py) |
 | 2026-11-07 | LeetCode Medium | Count Islands With Total Value Divisible by K | [leetcode.com](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k) | [python](leetcode/medium/3619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K.py) |
-| 2026-11-07 | LeetCode Easy | Create Grid With Exactly One Path | [leetcode.com](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | [python](leetcode/easy/3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) |
 # Advent of Code
 ### 2025
 | Day | Challenge | Time | Space | Problem | Solution |
@@ -524,6 +524,7 @@ This repository contains a collection of coding problems solved on various platf
 | 3532 | Path Existence Queries in a Graph I | O(n) | O(n) | [leetcode.com](https://leetcode.com/problems/path-existence-queries-in-a-graph-i/) | [python](leetcode/medium/3532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I.py) |
 | 3542 | Minimum Operations to Convert All Elements to Zero | O(n) | O(1) | [leetcode.com](https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero) | [python](leetcode/medium/3542.%20Minimum%20Operations%20to%20Convert%20All%20Elements%20to%20Zero.py) |
 | 3546 | Equal Sum Grid Partition I | O(n*m) | O(1) | [leetcode.com](https://leetcode.com/problems/equal-sum-grid-partition-i/) | [python](leetcode/medium/3546.%20Equal%20Sum%20Grid%20Partition%20I.py) |
+| 3561 | Resulting String After Adjacent Removals | O(n) | O(n) | [leetcode.com](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [python](leetcode/medium/3561.%20Resulting%20String%20After%20Adjacent%20Removals.py) |
 | 3577 | Count the Number of Computer Unlocking Permutations | O(n) | O(1) | [leetcode.com](https://leetcode.com/problems/count-the-number-of-computer-unlocking-permutations/) | [python](leetcode/medium/3577.%20Count%20the%20Number%20of%20Computer%20Unlocking%20Permutations.py) |
 | 3578 | Count Partitions With Max-Min Difference at Most K | O(n) | O(1) | [leetcode.com](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k) | [python](leetcode/medium/3578.%20Count%20Partitions%20With%20Max-Min%20Difference%20at%20Most%20K.py) |
 | 3612 | Process String with Special Operations I | O(2^n) | O(2^n) | [leetcode.com](https://leetcode.com/problems/process-string-with-special-operations-i/) | [python](leetcode/medium/3612.%20Process%20String%20with%20Special%20Operations%20I.py) |
